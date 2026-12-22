@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 760" role="img" aria-labelledby="t d" font-family="Segoe UI, Inter, Arial, sans-serif">
+  <title id="t">How Expert Eye-on-Pellet works</title>
+  <desc id="d">A closed loop: a camera monitors pellets at the disc, deep-learning models analyse size, moisture and build-up, and the controller sends optimum set points for disc speed, feed rate and water spray to the plant DCS over OPC UA.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#121A55"/><stop offset="1" stop-color="#0C0F22"/></linearGradient>
+    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#00B3C7"/><stop offset="1" stop-color="#3FD6E6"/></linearGradient>
+    <linearGradient id="g2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6C7BFF"/><stop offset="1" stop-color="#9AA6FF"/></linearGradient>
+    <linearGradient id="g3" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#F2A900"/><stop offset="1" stop-color="#FFC94A"/></linearGradient>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C9CEF0"/></marker>
+    <marker id="arA" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#F2A900"/></marker>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.3" fill="#2B3BA3" opacity=".5"/></pattern>
+  </defs>
+  <rect width="1600" height="760" rx="28" fill="url(#bg)"/>
+  <rect width="1600" height="760" rx="28" fill="url(#dots)"/>
+
+  <text x="60" y="78" font-size="22" font-weight="700" letter-spacing="4" fill="#3FD6E6">EXPERT EYE-ON-PELLET · CLOSED-LOOP VISION CONTROL</text>
+  <text x="60" y="124" font-size="40" font-weight="700" fill="#FFFFFF">See the pellets. Understand them. Control the disc.</text>
+
+  <!-- stage cards -->
+  <g transform="translate(60,170)">
+    <rect width="440" height="330" rx="22" fill="#151A3C" stroke="url(#g1)" stroke-width="3"/>
+    <circle cx="70" cy="70" r="40" fill="url(#g1)" filter="url(#glow)"/>
+    <text x="70" y="84" text-anchor="middle" font-size="38" font-weight="800" fill="#06202A">1</text>
+    <text x="130" y="62" font-size="16" font-weight="700" letter-spacing="3" fill="#3FD6E6">MONITOR</text>
+    <text x="130" y="94" font-size="27" font-weight="700" fill="#FFF">Camera &amp; illumination</text>
+    <g font-size="21" fill="#C9CEF0">
+      <text x="40" y="160">◆ GigE camera at the disc discharge</text>
+      <text x="40" y="200">◆ Flood lighting, IP65 enclosure</text>
+      <text x="40" y="240">◆ Live frames, dust- &amp; steam-robust</text>
+    </g>
+    <rect x="40" y="268" width="360" height="40" rx="20" fill="#0C2C3A"/>
+    <text x="220" y="295" text-anchor="middle" font-size="19" font-weight="700" fill="#3FD6E6">Real-time image stream</text>
+  </g>
+  <g transform="translate(580,170)">
+    <rect width="440" height="330" rx="22" fill="#151A3C" stroke="url(#g2)" stroke-width="3"/>
+    <circle cx="70" cy="70" r="40" fill="url(#g2)" filter="url(#glow)"/>
+    <text x="70" y="84" text-anchor="middle" font-size="38" font-weight="800" fill="#0C0F22">2</text>
+    <text x="130" y="62" font-size="16" font-weight="700" letter-spacing="3" fill="#9AA6FF">ANALYSE</text>
+    <text x="130" y="94" font-size="27" font-weight="700" fill="#FFF">Deep-learning vision</text>
+    <g font-size="21" fill="#C9CEF0">
+      <text x="40" y="160">◆ Lightweight U-Net segmentation</text>
+      <text x="40" y="200">◆ Ensembled CNN size classes</text>
+      <text x="40" y="240">◆ Moisture &amp; build-up detection</text>
+    </g>
+    <rect x="40" y="268" width="360" height="40" rx="20" fill="#1C2160"/>
+    <text x="220" y="295" text-anchor="middle" font-size="19" font-weight="700" fill="#9AA6FF">Size distribution · 8–16 mm target</text>
+  </g>
+  <g transform="translate(1100,170)">
+    <rect width="440" height="330" rx="22" fill="#151A3C" stroke="url(#g3)" stroke-width="3"/>
+    <circle cx="70" cy="70" r="40" fill="url(#g3)" filter="url(#glow)"/>
+    <text x="70" y="84" text-anchor="middle" font-size="38" font-weight="800" fill="#1A1300">3</text>
+    <text x="130" y="62" font-size="16" font-weight="700" letter-spacing="3" fill="#F2A900">CONTROL</text>
+    <text x="130" y="94" font-size="27" font-weight="700" fill="#FFF">Optimum set points</text>
+    <g font-size="21" fill="#C9CEF0">
+      <text x="40" y="160">◆ Disc speed (RPM)</text>
+      <text x="40" y="200">◆ Material feed rate (TPH)</text>
+      <text x="40" y="240">◆ Water spray (moisture)</text>
+    </g>
+    <rect x="40" y="268" width="360" height="40" rx="20" fill="#3A2A00"/>
+    <text x="220" y="295" text-anchor="middle" font-size="19" font-weight="700" fill="#F2A900">ABB 800xA DCS · OPC UA</text>
+  </g>
+
+  <!-- forward arrows -->
+  <line x1="505" y1="335" x2="572" y2="335" stroke="#C9CEF0" stroke-width="4" marker-end="url(#ar)"/>
+  <line x1="1025" y1="335" x2="1092" y2="335" stroke="#C9CEF0" stroke-width="4" marker-end="url(#ar)"/>
+
+  <!-- closed loop back to the plant -->
+  <path d="M1320,505 L1320,600 Q1320,640 1280,640 L320,640 Q280,640 280,600 L280,508" fill="none" stroke="#F2A900" stroke-width="4" stroke-dasharray="14 10" marker-end="url(#arA)"/>
+  <rect x="610" y="612" width="380" height="56" rx="28" fill="#F2A900"/>
+  <text x="800" y="648" text-anchor="middle" font-size="22" font-weight="800" fill="#1A1300">⟲  Pelletizer disc · closed loop</text>
+
+  <!-- outcome strip -->
+  <g font-size="22" font-weight="700" text-anchor="middle">
+    <text x="300" y="720" fill="#3FD6E6">No manual supervision</text>
+    <text x="800" y="720" fill="#FFFFFF">More on-size pellets · lower recycling load</text>
+    <text x="1300" y="720" fill="#F2A900">25 units · TRL-9 · Patent 504441</text>
+  </g>
+</svg>
